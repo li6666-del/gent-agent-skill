@@ -1,0 +1,27 @@
+{
+  "experiments": [
+    {
+      "experiment_id": "exp_001",
+      "title": "BER versus SNR for BPSK AWGN",
+      "figure_or_table": "Figure 1",
+      "task_id": "task_001",
+      "metric": "bit_error_rate",
+      "source_pages": [2],
+      "source_chunk_ids": ["chunk_002"],
+      "required_facts": [
+        {
+          "type": "channel_model",
+          "name": "AWGN channel"
+        },
+        {
+          "type": "modulation",
+          "name": "BPSK modulation"
+        }
+      ],
+      "status": "ready_with_limitations",
+      "limitations": [
+        "The exact Monte Carlo trial count is not specified."
+      ]
+    }
+  ]
+}

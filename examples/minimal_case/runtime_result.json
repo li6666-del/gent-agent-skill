@@ -1,0 +1,35 @@
+{
+  "enabled": true,
+  "passed": true,
+  "coverage": "1/1",
+  "completed_profiles": ["task_001"],
+  "repair_backend": "generic-agent",
+  "per_task": [
+    {
+      "task_id": "task_001",
+      "profile": "full",
+      "passed": true,
+      "returncode": 0,
+      "output_subdir": "task_001"
+    }
+  ],
+  "attempts": [
+    {
+      "task_id": "task_001",
+      "profile": "full",
+      "command": "python -m tasks.ber_awgn",
+      "returncode": 0
+    }
+  ],
+  "artifacts": {
+    "csv": ["repro_project/outputs/task_001/ber_snr.csv"],
+    "summaries": ["repro_project/outputs/task_001/summary.txt"],
+    "images": [
+      "repro_project/outputs/task_001/ber_snr.svg",
+      "repro_project/outputs/task_001/paper_locator.svg"
+    ]
+  },
+  "security_issues": [],
+  "requirements_issues": [],
+  "requirements_warnings": []
+}

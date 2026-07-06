@@ -1,0 +1,48 @@
+{
+  "risk_level": "medium",
+  "judgement_style": "reproducibility_risk_only",
+  "risk_dimensions": {
+    "information_completeness": {
+      "level": "medium",
+      "evidence": ["missing_information=1", "assumptions=1", "stage_fallback_used=False"]
+    },
+    "implementation_fidelity": {
+      "level": "low",
+      "evidence": ["required_files_present=True", "python_compiles=True", "scientific_issues=0"]
+    },
+    "runtime_reliability": {
+      "level": "low",
+      "evidence": ["runtime_enabled=True", "runtime_passed=True", "attempts=1"]
+    },
+    "result_alignment": {
+      "level": "low",
+      "evidence": ["result_review_enabled=True", "result_review_passed=True"]
+    },
+    "baseline_fairness": {
+      "level": "low",
+      "evidence": ["tasks_without_baseline=0"]
+    },
+    "security_isolation": {
+      "level": "low",
+      "evidence": ["security_issues=0", "requirements_issues=0"]
+    }
+  },
+  "missing_information_count": 1,
+  "assumptions_count": 1,
+  "findings": [
+    {
+      "type": "missing_information",
+      "message": "The paper does not state the exact Monte Carlo trial count.",
+      "count": 1
+    }
+  ],
+  "scientific_check": {
+    "ok": true,
+    "issues": []
+  },
+  "result_review": {
+    "enabled": true,
+    "passed": true
+  },
+  "note": "风险等级只表示工程复现风险，不等同于论文真伪结论。"
+}

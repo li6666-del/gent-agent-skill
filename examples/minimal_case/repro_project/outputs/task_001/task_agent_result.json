@@ -1,0 +1,20 @@
+{
+  "task_id": "task_001",
+  "status": "matched",
+  "summary": "本地 BPSK AWGN 理论曲线复现了 BER 随 SNR 增大而下降的趋势。",
+  "differences": [],
+  "possible_causes": [],
+  "remaining_uncertainties": [],
+  "evidence_files": [
+    "outputs/task_001/ber_snr.csv",
+    "outputs/task_001/summary.txt",
+    "outputs/task_001/ber_snr.svg",
+    "outputs/task_001/paper_locator.svg"
+  ],
+  "local_image_paths": [
+    "outputs/task_001/ber_snr.svg"
+  ],
+  "paper_image_paths": [
+    "outputs/task_001/paper_locator.svg"
+  ]
+}

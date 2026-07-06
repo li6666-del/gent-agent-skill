@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220" role="img" aria-label="Minimal paper locator">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <rect x="38" y="32" width="284" height="146" fill="none" stroke="#d62728" stroke-width="4"/>
+  <text x="62" y="102" font-size="18" font-family="Arial" fill="#333333">Figure 1 locator</text>
+  <text x="62" y="130" font-size="13" font-family="Arial" fill="#555555">Text-only fixture fallback</text>
+</svg>

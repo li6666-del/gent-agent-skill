@@ -1,0 +1,27 @@
+{
+  "current_stage": "stage0",
+  "allowed_action": "repair",
+  "blocked": false,
+  "repair_attempts": {},
+  "gate_reports": {
+    "final": {
+      "path": "audit/protocol_gate_final.json",
+      "overall_pass": false,
+      "error_count": 24,
+      "warning_count": 0
+    }
+  },
+  "history": [
+    {
+      "time": "2026-07-05T14:52:22+00:00",
+      "event": "refresh"
+    },
+    {
+      "time": "2026-07-05T14:52:33+00:00",
+      "event": "advance_rejected",
+      "stage": "stage0",
+      "reason": "stage0 gate has not passed"
+    }
+  ],
+  "updated_at": "2026-07-05T14:52:33+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "overall_result_credibility": "high",
+  "overall_alignment": "match",
+  "experiment_reviews": [
+    {
+      "task_id": "task_001",
+      "local_result_credibility": "high",
+      "paper_alignment": "match",
+      "scientific_verdict": "supports_paper_claim",
+      "dimension_reviews": [
+        {
+          "dimension": "artifact_coverage",
+          "rating": "strong",
+          "finding": "CSV and summary artifacts are present for the assigned task.",
+          "evidence": ["repro_project/outputs/task_001/ber_snr.csv", "repro_project/outputs/task_001/summary.txt"]
+        },
+        {
+          "dimension": "reproduction_logic",
+          "rating": "strong",
+          "finding": "The implementation uses the theoretical BPSK AWGN BER expression.",
+          "evidence": ["repro_project/tasks/ber_awgn.py"]
+        },
+        {
+          "dimension": "trend_shape",
+          "rating": "strong",
+          "finding": "The BER values decrease as SNR increases.",
+          "evidence": ["repro_project/outputs/task_001/ber_snr.csv"]
+        },
+        {
+          "dimension": "metric_axis_scale",
+          "rating": "acceptable",
+          "finding": "The CSV exposes snr_db and bit_error_rate columns matching the task metric.",
+          "evidence": ["repro_project/outputs/task_001/ber_snr.csv"]
+        },
+        {
+          "dimension": "baseline_comparison",
+          "rating": "acceptable",
+          "finding": "The task compares against the uncoded BPSK AWGN baseline.",
+          "evidence": ["repro_tasks.json"]
+        },
+        {
+          "dimension": "statistical_reliability",
+          "rating": "acceptable",
+          "finding": "The fixture uses a deterministic theoretical curve because the paper omitted trial count.",
+          "evidence": ["engineering_facts.json", "risk_report.json"]
+        },
+        {
+          "dimension": "conclusion_support",
+          "rating": "strong",
+          "finding": "The local result supports the paper claim that BER decreases with SNR.",
+          "evidence": ["paper_thesis.json", "repro_project/outputs/task_001/summary.txt"]
+        }
+      ],
+      "paper_result_summary": "The paper claims BER decreases as SNR increases.",
+      "local_result_summary": "The local theoretical BPSK AWGN curve decreases over 0, 5, and 10 dB.",
+      "differences": [],
+      "possible_causes": [],
+      "evidence": ["repro_project/outputs/task_001/ber_snr.csv", "paper_chunks.json"],
+      "limitations": ["The fixture has text evidence only; no real paper figure crop is included."],
+      "confidence": "high"
+    }
+  ],
+  "cross_experiment_findings": [
+    "The minimal case contains one task and one experiment."
+  ],
+  "recommended_human_checks": [
+    "For a real paper, compare the generated paper-side crop or locator image against the original figure."
+  ],
+  "note": "This is a schema-valid minimal fixture for the generic protocol."
+}

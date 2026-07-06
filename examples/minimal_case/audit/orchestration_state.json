@@ -1,0 +1,39 @@
+{
+  "current_stage": "complete",
+  "allowed_action": "complete",
+  "blocked": false,
+  "repair_attempts": {},
+  "gate_reports": {
+    "stage0": {
+      "path": "audit/protocol_gate_stage0.json",
+      "overall_pass": true,
+      "error_count": 0,
+      "warning_count": 0
+    },
+    "stage2": {
+      "path": "audit/protocol_gate_stage2.json",
+      "overall_pass": true,
+      "error_count": 0,
+      "warning_count": 0
+    },
+    "stage5": {
+      "path": "audit/protocol_gate_stage5.json",
+      "overall_pass": true,
+      "error_count": 0,
+      "warning_count": 0
+    },
+    "final": {
+      "path": "audit/protocol_gate_final.json",
+      "overall_pass": true,
+      "error_count": 0,
+      "warning_count": 0
+    }
+  },
+  "history": [
+    {
+      "time": "2026-07-05T15:53:43+00:00",
+      "event": "refresh"
+    }
+  ],
+  "updated_at": "2026-07-05T15:53:43+00:00"
+}

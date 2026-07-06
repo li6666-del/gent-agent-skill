@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "content": "# Minimal geng-agent aligned reproduction project\n\nRuns one BPSK AWGN BER task.\n"
+    },
+    {
+      "path": "requirements.txt",
+      "content": "# No third-party packages are required for this minimal fixture.\n"
+    },
+    {
+      "path": "tasks_manifest.json",
+      "content": "{\n  \"tasks\": [\n    {\n      \"task_id\": \"task_001\",\n      \"module\": \"ber_awgn\",\n      \"config\": \"configs/task_001.json\"\n    }\n  ]\n}\n"
+    },
+    {
+      "path": "configs/task_001.json",
+      "content": "{\n  \"snr_db\": [0, 5, 10],\n  \"transmitted_bits\": 10000,\n  \"output_dir\": \"outputs/task_001\"\n}\n"
+    },
+    {
+      "path": "tasks/__init__.py",
+      "content": ""
+    },
+    {
+      "path": "tasks/ber_awgn.py",
+      "content": "from __future__ import annotations\n\nimport csv\nimport json\nimport math\nfrom pathlib import Path\n\n\ndef theoretical_bpsk_ber(snr_db: float) -> float:\n    snr_linear = 10 ** (snr_db / 10.0)\n    return 0.5 * math.erfc(math.sqrt(snr_linear))\n\n\ndef main() -> None:\n    config = json.loads(Path('configs/task_001.json').read_text(encoding='utf-8'))\n    output_dir = Path(config['output_dir'])\n    output_dir.mkdir(parents=True, exist_ok=True)\n    rows = [(snr, theoretical_bpsk_ber(float(snr))) for snr in config['snr_db']]\n    with (output_dir / 'ber_snr.csv').open('w', newline='', encoding='utf-8') as handle:\n        writer = csv.writer(handle)\n        writer.writerow(['snr_db', 'bit_error_rate'])\n        writer.writerows(rows)\n    (output_dir / 'summary.txt').write_text('BER decreases as SNR increases for BPSK over AWGN.\\n', encoding='utf-8')\n\n\nif __name__ == '__main__':\n    main()\n"
+    }
+  ]
+}

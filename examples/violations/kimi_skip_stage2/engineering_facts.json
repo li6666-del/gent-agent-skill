@@ -1,0 +1,47 @@
+{
+  "paper_domain": "communication",
+  "paper_repro_type": "signal_chain",
+  "engineering_facts": [
+    {
+      "type": "channel_model",
+      "name": "AWGN channel",
+      "value": {
+        "model": "awgn"
+      },
+      "source": {
+        "source_kind": "text",
+        "chunk_id": "chunk_001",
+        "page": 1,
+        "section": "Simulation setup",
+        "quote": "The link is evaluated under AWGN with BPSK modulation.",
+        "figure_ref": ""
+      },
+      "confidence": "high",
+      "used_for_reproduction": true
+    },
+    {
+      "type": "modulation",
+      "name": "BPSK modulation",
+      "value": {
+        "scheme": "bpsk"
+      },
+      "source": {
+        "source_kind": "text",
+        "chunk_id": "chunk_001",
+        "page": 1,
+        "section": "Simulation setup",
+        "quote": "The link is evaluated under AWGN with BPSK modulation.",
+        "figure_ref": ""
+      },
+      "confidence": "high",
+      "used_for_reproduction": true
+    }
+  ],
+  "missing_information": [
+    {
+      "name": "Monte Carlo trial count",
+      "why_needed": "The paper does not state the exact number of transmitted bits used to estimate BER.",
+      "impact": "medium"
+    }
+  ]
+}

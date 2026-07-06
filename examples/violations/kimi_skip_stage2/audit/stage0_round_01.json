@@ -1,0 +1,32 @@
+{
+  "stage": "stage0",
+  "round": 1,
+  "worker_a": {
+    "mode": "subagent",
+    "no_additions": false,
+    "accepted_candidates": 21,
+    "summary": "Worker A found many new facts."
+  },
+  "worker_b": {
+    "mode": "subagent",
+    "no_additions": false,
+    "accepted_candidates": 36,
+    "summary": "Worker B found many new facts."
+  },
+  "host_merge": {
+    "accepted_additions": 40,
+    "rejected_additions": [],
+    "conflicts": []
+  },
+  "validation": {
+    "passed": true
+  },
+  "coverage_check": {
+    "passed": true,
+    "missing": []
+  },
+  "stop_or_continue": {
+    "decision": "stop",
+    "reason": "Host considered coverage sufficient and stopped early."
+  }
+}

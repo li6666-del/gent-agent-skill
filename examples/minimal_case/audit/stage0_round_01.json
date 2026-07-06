@@ -1,0 +1,37 @@
+{
+  "stage": "stage0",
+  "round": 1,
+  "worker_a": {
+    "mode": "sequential_simulation",
+    "no_additions": true,
+    "evidence_files": [
+      "audit/notes.md"
+    ],
+    "summary": "Worker A found no additional engineering facts beyond the minimal fixture."
+  },
+  "worker_b": {
+    "mode": "sequential_simulation",
+    "no_additions": true,
+    "evidence_files": [
+      "audit/notes.md"
+    ],
+    "summary": "Worker B independently found no additional engineering facts beyond the minimal fixture."
+  },
+  "host_merge": {
+    "accepted_additions": 0,
+    "rejected_additions": [],
+    "conflicts": []
+  },
+  "validation": {
+    "passed": true,
+    "artifact": "engineering_facts.json"
+  },
+  "coverage_check": {
+    "passed": true,
+    "missing": []
+  },
+  "stop_or_continue": {
+    "decision": "stop",
+    "reason": "Both workers reported no_additions and the host coverage check found no gap in this minimal fixture."
+  }
+}

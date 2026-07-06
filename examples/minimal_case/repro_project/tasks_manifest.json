@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "module": "ber_awgn",
+      "config": "configs/task_001.json"
+    }
+  ]
+}

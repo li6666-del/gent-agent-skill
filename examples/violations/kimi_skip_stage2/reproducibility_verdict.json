@@ -1,0 +1,16 @@
+{
+  "verdict": "conditionally_reproducible",
+  "confidence": "medium",
+  "reason": "Host declared the case sufficient despite missing protocol evidence.",
+  "required_for_full_reproduction": [
+    "Run full task execution"
+  ],
+  "blockers": [
+    "No task writer records"
+  ],
+  "sufficient_with_assumptions": true,
+  "assumptions_needed": [
+    "Smoke output stands in for full execution"
+  ],
+  "reproducibility_score": 0.62
+}

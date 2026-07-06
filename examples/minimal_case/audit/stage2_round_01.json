@@ -1,0 +1,37 @@
+{
+  "stage": "stage2",
+  "round": 1,
+  "worker_a": {
+    "mode": "sequential_simulation",
+    "no_additions": true,
+    "evidence_files": [
+      "repro_tasks.json"
+    ],
+    "summary": "Worker A found no missing reproduction tasks beyond task_001."
+  },
+  "worker_b": {
+    "mode": "sequential_simulation",
+    "no_additions": true,
+    "evidence_files": [
+      "repro_tasks.json"
+    ],
+    "summary": "Worker B independently found no missing reproduction tasks beyond task_001."
+  },
+  "host_merge": {
+    "accepted_additions": 0,
+    "rejected_additions": [],
+    "conflicts": []
+  },
+  "validation": {
+    "passed": true,
+    "artifact": "repro_tasks.json"
+  },
+  "coverage_check": {
+    "passed": true,
+    "missing": []
+  },
+  "stop_or_continue": {
+    "decision": "stop",
+    "reason": "Both workers reported no_additions and the single minimal claim is covered by task_001."
+  }
+}

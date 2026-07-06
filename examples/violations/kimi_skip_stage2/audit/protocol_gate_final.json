@@ -1,0 +1,184 @@
+{
+  "overall_pass": false,
+  "case_root": "C:\\Users\\84475\\Documents\\耿同学skill\\examples\\violations\\kimi_skip_stage2",
+  "phase": "final",
+  "error_count": 25,
+  "warning_count": 0,
+  "findings": [
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.reasons: required field is missing",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.recommended_action: required field is missing",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.reason: additional property is not allowed",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.required_for_full_reproduction: additional property is not allowed",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.blockers: additional property is not allowed",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.sufficient_with_assumptions: additional property is not allowed",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.assumptions_needed: additional property is not allowed",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.reproducibility_score: additional property is not allowed",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "schema",
+      "code": "schema.reproducibility_verdict",
+      "severity": "error",
+      "message": "$.verdict: value 'conditionally_reproducible' is not one of ['fully_reproduced', 'mostly_reproduced', 'partially_reproduced', 'inconclusive', 'high_reproducibility_risk', 'failed_to_reproduce']",
+      "path": "reproducibility_verdict.json"
+    },
+    {
+      "phase": "stage0",
+      "code": "stage0.worker_a_not_no_additions",
+      "severity": "error",
+      "message": "cannot stop before round 5 unless Worker A explicitly reports no_additions",
+      "path": "audit/stage0_round_01.json"
+    },
+    {
+      "phase": "stage0",
+      "code": "stage0.worker_b_not_no_additions",
+      "severity": "error",
+      "message": "cannot stop before round 5 unless Worker B explicitly reports no_additions",
+      "path": "audit/stage0_round_01.json"
+    },
+    {
+      "phase": "stage0",
+      "code": "stage0.accepted_additions_before_stop",
+      "severity": "error",
+      "message": "cannot stop before round 5 unless host_merge accepted_additions is 0",
+      "path": "audit/stage0_round_01.json"
+    },
+    {
+      "phase": "stage2",
+      "code": "stage2.missing_round_record",
+      "severity": "error",
+      "message": "Stage 2 has no paired-worker round record with worker_a, worker_b, host_merge, coverage_check, and stop_or_continue",
+      "path": "audit"
+    },
+    {
+      "phase": "stage2",
+      "code": "stage2.advanced_without_gate",
+      "severity": "error",
+      "message": "Stage 3 output exists before Stage 2 gate evidence passed",
+      "path": "experiment_index.json"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_repro_project_manifest",
+      "severity": "error",
+      "message": "missing required file: repro_project_manifest.json",
+      "path": "repro_project_manifest.json"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_tasks_dir",
+      "severity": "error",
+      "message": "missing required directory: tasks",
+      "path": "repro_project/tasks"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_configs_dir",
+      "severity": "error",
+      "message": "missing required directory: configs",
+      "path": "repro_project/configs"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_tasks_manifest",
+      "severity": "error",
+      "message": "missing required JSON file: tasks_manifest.json",
+      "path": "repro_project/tasks_manifest.json"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_runtime_result",
+      "severity": "error",
+      "message": "missing required JSON file: runtime_result.json",
+      "path": "runtime_result.json"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_task_writer_records",
+      "severity": "error",
+      "message": "missing required JSON file: 03c_task_writers_records.json",
+      "path": "audit/03c_task_writers_records.json"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.missing_task_output_dir",
+      "severity": "error",
+      "message": "missing output directory for task task_001",
+      "path": "repro_project/outputs/task_001"
+    },
+    {
+      "phase": "stage5",
+      "code": "stage5.smoke_without_runtime",
+      "severity": "error",
+      "message": "smoke artifacts exist but runtime_result.json is missing; smoke cannot stand in for final execution",
+      "path": "repro_project/config_smoke.json"
+    },
+    {
+      "phase": "final",
+      "code": "final.missing_risk_report.json",
+      "severity": "error",
+      "message": "missing required file: risk_report.json",
+      "path": "risk_report.json"
+    },
+    {
+      "phase": "final",
+      "code": "final.missing_result_review.md",
+      "severity": "error",
+      "message": "missing required file: result_review.md",
+      "path": "result_review.md"
+    },
+    {
+      "phase": "final",
+      "code": "final.stage6_before_stage5_gate",
+      "severity": "error",
+      "message": "Stage 6/final completion requires saved audit/protocol_gate_stage5.json with overall_pass=true",
+      "path": "audit/protocol_gate_stage5.json"
+    }
+  ]
+}

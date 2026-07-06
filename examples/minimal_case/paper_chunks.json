@@ -1,0 +1,14 @@
+[
+  {
+    "chunk_id": "chunk_001",
+    "page": 1,
+    "section": "Simulation setup",
+    "text": "The link is evaluated under AWGN with BPSK modulation over SNR values from 0 dB to 10 dB."
+  },
+  {
+    "chunk_id": "chunk_002",
+    "page": 2,
+    "section": "Results",
+    "text": "The reported BER curve decreases as SNR increases and is compared against an uncoded BPSK AWGN baseline."
+  }
+]

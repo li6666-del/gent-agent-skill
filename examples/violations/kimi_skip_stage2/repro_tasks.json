@@ -1,0 +1,54 @@
+{
+  "repro_tasks": [
+    {
+      "task_id": "task_001",
+      "target": "Reproduce the BER versus SNR trend for BPSK over AWGN.",
+      "metric": "bit_error_rate",
+      "metric_formula": "bit_error_rate = bit_errors / transmitted_bits",
+      "figure_or_claim": "Figure 1: BER decreases as SNR increases.",
+      "expected_artifacts": [
+        "outputs/task_001/ber_snr.csv",
+        "outputs/task_001/summary.txt"
+      ],
+      "output_columns": [
+        "snr_db",
+        "bit_error_rate"
+      ],
+      "expected_trend": {
+        "x_axis": "snr_db",
+        "y_axis": "bit_error_rate",
+        "direction": "decreasing",
+        "reason": "Higher SNR reduces the AWGN decision error probability for BPSK."
+      },
+      "comparison": {
+        "baselines": [
+          "uncoded_bpsk_awgn"
+        ],
+        "curve_groups": [
+          "local_reproduction",
+          "paper_curve"
+        ],
+        "tolerance": "Trend and ordering must match."
+      },
+      "required_facts": [
+        {
+          "type": "channel_model",
+          "name": "AWGN channel"
+        },
+        {
+          "type": "modulation",
+          "name": "BPSK modulation"
+        }
+      ],
+      "assumptions": [
+        {
+          "name": "transmitted_bits",
+          "default_value": 10000,
+          "reason": "The paper does not state the Monte Carlo sample count.",
+          "risk": "medium"
+        }
+      ],
+      "risk_if_unreproducible": "If the curve is not decreasing, the reproduction logic is inconsistent with the paper."
+    }
+  ]
+}

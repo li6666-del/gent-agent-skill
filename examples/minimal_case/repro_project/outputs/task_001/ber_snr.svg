@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220" role="img" aria-label="Minimal BER curve">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <line x1="45" y1="180" x2="325" y2="180" stroke="#333333" stroke-width="2"/>
+  <line x1="45" y1="180" x2="45" y2="25" stroke="#333333" stroke-width="2"/>
+  <polyline points="65,55 180,105 300,160" fill="none" stroke="#1f77b4" stroke-width="4"/>
+  <circle cx="65" cy="55" r="5" fill="#1f77b4"/>
+  <circle cx="180" cy="105" r="5" fill="#1f77b4"/>
+  <circle cx="300" cy="160" r="5" fill="#1f77b4"/>
+  <text x="160" y="210" font-size="13" font-family="Arial">SNR dB</text>
+  <text x="8" y="34" font-size="13" font-family="Arial">BER</text>
+</svg>

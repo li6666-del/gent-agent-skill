@@ -1,0 +1,9 @@
+{
+  "verdict": "mostly_reproduced",
+  "confidence": "medium",
+  "reasons": [
+    "The expected BER trend is reproduced by a deterministic BPSK AWGN calculation.",
+    "Exact numeric parity is limited by the missing Monte Carlo trial count."
+  ],
+  "recommended_action": "For a real case, inspect the paper-side crop or locator image and rerun with the paper's exact simulation parameters if available."
+}

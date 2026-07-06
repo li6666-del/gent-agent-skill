@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "task_writer_status": "matched",
+      "structural_ok": true,
+      "writer_error_kind": null,
+      "blocked_reason": null,
+      "warnings": [],
+      "output_dir": "repro_project/outputs/task_001"
+    }
+  ]
+}

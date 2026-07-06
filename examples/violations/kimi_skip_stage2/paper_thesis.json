@@ -1,0 +1,23 @@
+{
+  "central_claim": "For the simple BPSK AWGN link, the bit error rate decreases as SNR increases.",
+  "proposed_method": "BPSK transmission over an AWGN channel",
+  "mechanism": "Higher SNR reduces hard-decision symbol errors.",
+  "comparisons": [
+    {
+      "claim_id": "claim_ber_snr",
+      "methods_best_to_worst": [
+        "higher_snr_bpsk",
+        "lower_snr_bpsk"
+      ],
+      "expected_ordering": "BER at 10 dB should be lower than BER at 5 dB, which should be lower than BER at 0 dB.",
+      "metric": "bit_error_rate",
+      "regime": "AWGN channel, BPSK modulation",
+      "figure_ref": "Figure 1",
+      "mechanism_note": "Increasing SNR lowers the Gaussian tail probability crossing the BPSK decision boundary."
+    }
+  ],
+  "headline_shape": "A monotonically decreasing BER-versus-SNR curve.",
+  "caveats": [
+    "Exact BER values depend on the number of simulated bits."
+  ]
+}

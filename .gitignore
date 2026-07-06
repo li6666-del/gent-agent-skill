@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Protocol runtime outputs
+outputs/
+run/
+*.log
+!examples/minimal_case/repro_project/outputs/
+!examples/minimal_case/repro_project/outputs/**
+
+# Reports (generated)
+coverage_report.json
+tasks_coverage_report.json
+gap_summary.json
+missing_impact_report.json
+validation_report.json
+security_scan_report.json
+
+# Case artifacts (user-generated, not committed)
+cases/
+case_current/
+case_*/
+
+# Temporary files
+*.tmp
+.temp/

@@ -1,0 +1,12 @@
+{
+  "target_figure": "Figure 1",
+  "source_page": 2,
+  "bbox_norm": null,
+  "confidence": "low",
+  "contains_only_target": false,
+  "fallback_used": true,
+  "reason": "The minimal fixture contains text chunks only and no rendered paper page image.",
+  "paper_image_paths": [
+    "outputs/task_001/paper_locator.svg"
+  ]
+}

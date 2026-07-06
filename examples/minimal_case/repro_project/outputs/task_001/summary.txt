@@ -1,0 +1,1 @@
+BER decreases as SNR increases for BPSK over AWGN.
